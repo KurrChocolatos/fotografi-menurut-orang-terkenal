@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Photography Archive</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 28px 18px; background: #111; color: #f5f5f5;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .page { width: 100%; max-width: 540px; }
+    .eyebrow { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #999; }
+    h1 { font-size: clamp(34px, 8vw, 54px); line-height: 1; letter-spacing: -.04em; margin: 18px 0 14px; font-weight: 600; }
+    .intro { color: #b8b8b8; line-height: 1.6; font-size: 14px; max-width: 410px; margin-bottom: 34px; }
+    .links { display: grid; gap: 12px; }
+    a.link-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      text-decoration: none; color: #f5f5f5; padding: 19px 20px;
+      border: 1px solid #353535; border-radius: 14px; background: #191919;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+    a.link-card:hover { transform: translateY(-2px); border-color: #777; background: #202020; }
+    .number { font-size: 11px; color: #8b8b8b; letter-spacing: .1em; margin-bottom: 7px; }
+    .title { font-size: 16px; font-weight: 600; }
+    .subtitle { font-size: 12px; color: #9e9e9e; margin-top: 5px; }
+    .arrow { font-size: 20px; color: #bdbdbd; }
+    footer { margin-top: 36px; border-top: 1px solid #2a2a2a; padding-top: 16px; font-size: 10px; letter-spacing: .18em; color: #777; text-transform: uppercase; }
+    @media (prefers-reduced-motion: reduce) { a.link-card { transition: none; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="eyebrow">A curated photography reading list</div>
+    <h1>Photography<br>Archive.</h1>
+    <p class="intro">Explore the stories, perspectives, and artistic approaches of influential photographers through these selected references.</p>
+    <section class="links" aria-label="Photography references">
+      <a class="link-card" href="https://www-theartstory-org.translate.goog/artist/cartier-bresson-henri/?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc" target="_blank" rel="noopener noreferrer">
+        <div><div class="number">01 / PHOTOGRAPHER</div><div class="title">Henri Cartier-Bresson</div><div class="subtitle">Biography & artistic approach</div></div><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://www.britannica.com/biography/Ansel-Adams-on-photographic-art-2215530" target="_blank" rel="noopener noreferrer">
+        <div><div class="number">02 / PHOTOGRAPHER</div><div class="title">Ansel Adams</div><div class="subtitle">Photographic art & legacy</div></div><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://aboutphotography-blog.translate.goog/photographer/elliott-erwitt?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc" target="_blank" rel="noopener noreferrer">
+        <div><div class="number">03 / PHOTOGRAPHER</div><div class="title">Elliott Erwitt</div><div class="subtitle">Photographer profile & work</div></div><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+    <footer>Photography archive · Selected references</footer>
+  </main>
+</body>
+</html>
